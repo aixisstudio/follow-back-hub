@@ -19,7 +19,9 @@ Builders listed by craft. **[Browse the directory](DIRECTORY.md)** - or add your
 - [@username](https://github.com/username) - one honest sentence about what you build (no marketing, no emoji walls)
 ```
 
-3. Open a PR. Merged within a day if the entry is honest.
+3. Open a PR. If you changed only `DIRECTORY.md` and added only your own line in exactly that format, it is merged automatically. Anything else is reviewed by a human.
+
+The older `followers.md` list is kept for the people already on it; new entries go in `DIRECTORY.md`.
 
 ## Rules that keep this useful
 
