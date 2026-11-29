@@ -1,55 +1,42 @@
-# Follow Back Hub
+# Builder Discovery Hub
 
-**English** | [Français](README.fr.md) | [Español](README.es.md) | [中文](README.zh-CN.md) | [日本語](README.ja.md) | [Русский](README.ru.md)
+**English** | [Francais](README.fr.md) | [Espanol](README.es.md) | [Chinese](README.zh-CN.md) | [Japanese](README.ja.md) | [Russian](README.ru.md)
 
-Follow-for-follow hub — add your handle, follow everyone
+A directory of builders, organized by what they actually build - so you can find people worth following because their work interests you, not because of an empty reciprocal arrangement.
 
-## 🤝 The follow-for-follow community hub
+## An honest note first
 
-GitHub is more fun with an audience. This hub works in two steps:
+This repo used to be a follow-for-follow hub. We shut that down deliberately: mass reciprocal following violates the spirit of GitHub community guidelines, and worse, it is hollow. A hundred followers who never read your work are worth less than three who do. What actually helps builders is **discovery by interest** - so that is what this is.
 
-## 🪜 Join the list
+## The directory
 
-1. Fork this repo
-2. Add your GitHub handle to [`followers.md`](followers.md):
-   ```markdown
-   - [@your-username](https://github.com/your-username)
-   ```
-3. Open a PR — the bot auto-merges it ✅
+Builders listed by craft. **[Browse the directory](DIRECTORY.md)** - or add yourself:
 
-## 💞 The deal
+1. Fork this repo.
+2. Add one entry to `DIRECTORY.md` in the right category:
 
-**Follow everyone on the list — they follow you back.** That's the whole contract. New members join the bottom of the list and work their way through it.
+```
+- [@username](https://github.com/username) - one honest sentence about what you build (no marketing, no emoji walls)
+```
 
-## ⚖️ House rules
+3. Open a PR. Merged within a day if the entry is honest.
 
-- Real accounts only — bots get removed
-- If you join and don't follow back, you'll be quietly dropped from the list
-- Follow [aixisstudio](https://github.com/aixisstudio) while you're here 😏
+## Rules that keep this useful
 
-## 📋 The list
+- **One line, no hype.** "I build CLI tools for log analysis" - good. "10x dev changing the world" - rejected.
+- **You must have public work.** This is a directory of builders; empty profiles get declined kindly.
+- **Categories over clout.** Entries are grouped by craft, not follower counts. There is no leaderboard here, by design.
+- **Following is your choice.** If someone's work interests you, follow them because of it. Nobody tracks who follows back - that is the entire point.
 
-See [`followers.md`](followers.md) — and start following.
+## Categories
 
-## 🤖 Auto follow-back
+- devtools and CLI
+- web and SaaS products
+- AI/ML builders
+- security researchers
+- open-source maintainers
+- students and career-switchers (everyone starts somewhere)
 
-When your PR adding your username merges, the Action automatically follows you from `@aixisstudio` — no manual step, no waiting. The merge *is* the follow trigger.
+## Why genuine connection beats numbers
 
-## 📊 Live stats
-
-| Metric | Where |
-|---|---|
-| Followers | [github.com/aixisstudio](https://github.com/aixisstudio) |
-| Chain length | `followers.md` (this repo) |
-| Your position | line number in the file |
-
-## 🧠 Why hubs work
-
-Follow-back lists concentrate a community that *wants* to be followed. Each new member sees ~everyone before them — so the earlier you join, the more follows you accumulate passively.
-
----
-Maintained by [aixisstudio](https://github.com/aixisstudio) — author of [Wiretap](https://github.com/aixisstudio/Wiretap), the open-source application firewall.
-
-## License
-
-MIT
+GitHub's own discovery surfaces - the feed, trending, topic pages - respond to real engagement, not raw counts. Builders who grow sustainably do it by shipping visibly and helping others' projects. This directory is a starting point for the second part: find people whose work you actually care about, then contribute to it.
