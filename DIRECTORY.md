@@ -8,6 +8,8 @@ One honest line per builder. Categories, not clout.
 
 ## Web and SaaS products
 
+- [@congtran18](https://github.com/congtran18) - builds full-stack TypeScript/React web apps and containerized Node.js services on AWS
+
 _Your entry here._
 
 ## AI/ML builders
